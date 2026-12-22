@@ -2,7 +2,7 @@
 
 Forms that ask one question at a time, like a chat, for quote requests, bookings and first questions. One small Rust program with a web dashboard, sign-in and alerts.
 
-![A chat that asks for a quote](docs/chats.jpg)
+![A chat that asks for a quote](/docs/chats.jpg)
 
 ## What it does
 
